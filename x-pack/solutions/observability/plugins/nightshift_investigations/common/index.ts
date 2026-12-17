@@ -141,7 +141,7 @@ export interface StartInvestigationResponse {
   execution_id?: string;
 }
 
-export const NIGHTSHIFT_INVESTIGATION_AGENT_ID = 'nightshift.investigation';
+export { NIGHTSHIFT_INVESTIGATION_AGENT_ID } from './investigation_agent';
 
 export const NIGHTSHIFT_DECISION_TREE_REINFORCEMENT_AGENT_ID =
   'significant-events.decision-tree-reinforcement';
