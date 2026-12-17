@@ -17,10 +17,10 @@ import type {
   EvidenceChart,
   InvestigationEvidence,
 } from '@kbn/agentic-investigations-plugin/common';
-import { renderInvestigationSlackMessage } from '../../server/lib/notifications/investigation_slack_composition';
-import { testIsomerRuntime } from '../../server/lib/notifications/notification_routing.mock';
-import { toNotifiableInvestigation } from '../../server/lib/notifications/to_notifiable_investigation';
-import { createInvestigationFixtures } from './investigation_fixtures';
+import { renderInvestigationSlackMessage } from '../server/lib/notifications/investigation_slack_composition';
+import { testIsomerRuntime } from '../server/lib/notifications/notification_routing.mock';
+import { toNotifiableInvestigation } from '../server/lib/notifications/to_notifiable_investigation';
+import { createInvestigationFixtures } from './__fixtures__/investigations';
 
 const fixtures = createInvestigationFixtures(Date.parse('2026-12-15T02:00:00Z'));
 

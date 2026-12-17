@@ -263,3 +263,4 @@ export type InvestigationContext = z.infer<typeof freeFormContextSchema>;
 export const notificationPhaseSchema = lazySchema(() =>
   z.enum(['started', 'completed', 'failed', 'timed_out'])
 );
+export type NotificationPhase = z.infer<typeof notificationPhaseSchema>;

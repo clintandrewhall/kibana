@@ -10,7 +10,7 @@ import type { StudioConfig } from '@elastic/isomer-sdk';
 import { MAX_INPUT_CHARACTERS, MAX_INPUT_VALUES } from '@elastic/isomer-sdk';
 import { createKibanaIsomerRuntime } from '@kbn/isomer';
 import { componentsPack } from '@kbn/isomer-components';
-import { createInvestigationFixtures } from './investigation_fixtures';
+import { createInvestigationFixtures } from '../../common/__fixtures__/investigations';
 
 // The `isomer` plugin's runtime, so previews match what Slack is sent.
 const runtime = createKibanaIsomerRuntime({

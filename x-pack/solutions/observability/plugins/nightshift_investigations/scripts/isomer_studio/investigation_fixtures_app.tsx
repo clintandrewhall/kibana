@@ -7,8 +7,8 @@
 
 import React, { useMemo } from 'react';
 import type { StudioAppProps } from '@elastic/isomer-sdk';
-import { createInvestigationFixtures } from './investigation_fixtures';
-import type { InvestigationFixture } from './investigation_fixtures';
+import { createInvestigationFixtures } from '../../common/__fixtures__/investigations';
+import type { InvestigationFixture } from '../../common/__fixtures__/investigations';
 import { toFixtureComposition } from './fixture_composition';
 
 // Studio bundles this page with only React shared, so it uses plain markup rather than EUI.

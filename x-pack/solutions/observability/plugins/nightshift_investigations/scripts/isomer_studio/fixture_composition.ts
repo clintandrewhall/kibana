@@ -8,7 +8,7 @@
 import type { Composition, PrimitiveNode } from '@elastic/isomer-sdk';
 import { buildInvestigationSlackComposition } from '../../server/lib/notifications/investigation_slack_composition';
 import { toNotifiableInvestigation } from '../../server/lib/notifications/to_notifiable_investigation';
-import type { InvestigationFixture } from './investigation_fixtures';
+import type { InvestigationFixture } from '../../common/__fixtures__/investigations';
 
 /** The lifecycle message composition a fixture's investigation is sent to Slack as. */
 export const toFixtureComposition = ({
